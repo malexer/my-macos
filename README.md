@@ -8,6 +8,7 @@
 * [Fantastical 2](https://flexibits.com/fantastical) (Note: unfortunately the last update Fantastical 3 is a subscription based)
 * [IINA](https://github.com/lhc70000/iina)
 * [PopClip](https://pilotmoon.com/popclip/)
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 * [Spectacle](https://www.spectacleapp.com) - allows to organize your windows without using a mouse.
 * [Sublime Text](https://www.sublimetext.com)
 * [Things 3](https://culturedcode.com/things/)
